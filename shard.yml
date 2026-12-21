@@ -1,0 +1,10 @@
+name: ara3670
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Railways & Stations Route Planner — plans a route over rail journeys from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3670, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3670:
+    main: src/main.cr
